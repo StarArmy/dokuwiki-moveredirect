@@ -111,13 +111,13 @@ class action_plugin_moveredirect extends ActionPlugin
                 continue;
             }
 
-            // Separate optional inline comment so it isn't lost.
+            // Separate optional inline comment (requires whitespace before '#')
+            // so page anchors like 'page:target#section' stay attached to the target.
             $commentPart = '';
             $rulePart = $line;
-            $hashPos = strpos($line, '#');
-            if ($hashPos !== false) {
-                $rulePart = substr($line, 0, $hashPos);
-                $commentPart = substr($line, $hashPos);
+            if (preg_match('/^(.*?)\s+(#.*)$/', $line, $matches)) {
+                $rulePart = $matches[1];
+                $commentPart = $matches[2];
             }
 
             $parts = preg_split('/\s+/', trim($rulePart), 2);
