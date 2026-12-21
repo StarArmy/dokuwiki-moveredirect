@@ -1,7 +1,7 @@
 base   moveredirect
 author Star Army Roleplaying Community
 email  stararmy@gmail.com
-date   2026-12-20
+date   2026-12-21
 name   Move to Redirect Bridge
 desc   Automatically records page moves from the Move plugin in the Redirect plugin's redirect.conf file
 url    https://www.dokuwiki.org/plugin:moveredirect
