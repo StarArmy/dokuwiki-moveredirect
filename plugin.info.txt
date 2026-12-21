@@ -1,5 +1,5 @@
 base   moveredirect
-author Wesley Davis / Star Army
+author Star Army Roleplaying Community
 email  stararmy@gmail.com
 date   2026-12-20
 name   Move to Redirect Bridge
