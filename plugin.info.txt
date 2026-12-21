@@ -1,6 +1,6 @@
 base   moveredirect
 author Wesley Davis / Star Army
-email  
+email  stararmy@gmail.com
 date   2026-12-20
 name   Move to Redirect Bridge
 desc   Automatically records page moves from the Move plugin in the Redirect plugin's redirect.conf file
